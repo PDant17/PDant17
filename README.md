@@ -1,12 +1,11 @@
-<h1 align="center">Hi 👋, I'm Pietro</h1>
-<h3 align="center">A Computer Science student @ University of Salerno</h3>
+<h1 align="center">Hey, it's me! Pietro!</h1>
 
-# 💫 About Me:
-👀 I'm interested in videogames, movies, tv series, books, anime and manga<br>
-🌱 I’m currently learning new chess openings and Polski<br>
-🔭 Currently I'm not working on any major project
+## 💫 Three things to know about me:
+1. I'm a videogame enthusiast and a Computer Science student :video_game:
+2. I also watch too many movies and tv series :popcorn:
+3. I really enjoy playing a good chess match :chess_pawn:
 
-# 💻 Tech Stack:
+## 💻 Tech Stack:
 ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
@@ -38,15 +37,12 @@
 ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white)
 ![Slack](https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=slack&logoColor=white)
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=PDant17&theme=dark&hide_border=false&include_all_commits=true&count_private=true)
-![](https://nirzak-streak-stats.vercel.app/?user=PDant17&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=PDant17&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+## 📊 GitHub Stats:
+![Stats](https://github-stats-extended.vercel.app/api?username=PDant17&theme=github_dark_dimmed&hide_border=false&include_all_commits=true&count_private=true)
+![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=PDant17&theme=github_dark_dimmed&langs_count=8&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=PDant17&theme=dark&no-frame=true&no-bg=true&margin-w=4)
+![GitHub Streak](https://streak-stats.demolab.com/?user=PDant17&theme=github_dark_dimmed)
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=PDant17&limit=5&theme=dark&combine_all_yearly_contributions=true)
+![](https://github-contributor-stats.vercel.app/api?username=PDant17&theme=github_dark_dimmed&limit=5&combine_all_yearly_contributions=true)
 
 ---
